@@ -1,0 +1,22 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	deleted:    apple-touch-icon.png
+#	deleted:    favicon-96x96.png
+#	deleted:    favicon.ico
+#	deleted:    favicon.svg
+#	new file:   img/hand-load.svg
+#	new file:   img/paper.png
+#	new file:   img/rock.png
+#	new file:   img/scissors.png
+#	new file:   img/tipa-logo.svg
+#	modified:   index.html
+#	renamed:    app.js -> js/app.js
+#	deleted:    web-app-manifest-192x192.png
+#	deleted:    web-app-manifest-512x512.png
+#
